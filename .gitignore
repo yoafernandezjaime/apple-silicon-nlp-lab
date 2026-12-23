@@ -1,0 +1,4 @@
+venv/
+__pycache__/
+results_bert/
+.DS_Store
